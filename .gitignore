@@ -1,8 +1,6 @@
-*/**/__pycache__
-build/
-test/logs/*
-!.gitkeep
-gds/**/*.gltf
-
+node_modules/
+out/
+dist/
+.vscode/
 .DS_Store
-results.xml
+*.log
